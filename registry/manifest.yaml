@@ -1,0 +1,18 @@
+repo_id: researchartifactcompiler
+repo_name: ResearchArtifactCompiler
+github_repo: pakkinlau/ResearchArtifactCompiler
+status: gva_v0_3_incubation_candidate
+gva_version_basis: "0.3"
+gva_version_status: guarded_design_snapshot
+canonical_surfaces:
+  - docs/gva_v0_3_boundary.md
+  - registry/manifest.yaml
+  - receipts/initialization_receipt.md
+primary_candidate_nodes:
+  - ArtifactObject
+  - ProductObject
+  - SourcePointer
+  - ArtifactReceipt
+production_use: false
+release_claim: false
+
